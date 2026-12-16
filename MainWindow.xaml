@@ -1,0 +1,48 @@
+﻿<Window x:Class="Actividad_1_UserControl.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Actividad_1_UserControl"
+		xmlns:controls="clr-namespace:Actividad_1_UserControl.Controls"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+	<StackPanel Orientation="Vertical">
+		<GroupBox Header="Ejercicio 1 · ColorLabel " Padding="10" Margin="0,0,0,10">
+			<StackPanel Orientation="Horizontal" Margin="20">
+				<controls:ColorLabel
+				Texto="Aprobado"
+				ColorDeFondo="Green"
+				Margin="5"
+				/>
+				
+				<controls:ColorLabel
+				Texto="Pendiente"
+				ColorDeFondo="Yellow"
+				Margin="5"
+				/>
+
+				<controls:ColorLabel
+				Texto="Sin Color"
+				ColorDeFondo="Gray"
+				Margin="5"
+				/>
+			</StackPanel>
+		</GroupBox>
+		
+		<GroupBox Header="Ejercicio 1 · ColorLabel " Padding="10" Margin="0,0,0,10">
+			<StackPanel Orientation="Horizontal" Margin="20">
+				<controls:ColorLabel
+				Texto="Aprobado"
+				ColorDeFondo="Green"
+				Margin="5"
+			/>
+				<controls:ColorLabel
+				Texto="Pendiente"
+				ColorDeFondo="Yellow"
+				Margin="5"
+			/>
+			</StackPanel>
+		</GroupBox>
+	</StackPanel>
+</Window>
